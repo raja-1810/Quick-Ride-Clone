@@ -1,0 +1,582 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    display: flex;
+    gap: 30px;
+}
+#one{
+    padding-left: 100px;
+    /* border: 2px solid; */
+    display: flex;
+    gap: 120px;
+    height: 90px;
+    width: 800px;
+    align-items: center;
+}
+
+#logo{
+    height: 70px;
+}
+#yellowTaxi{
+    border: 3px solid green;
+    background-color: #f5f5f5;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    display: flex;
+    height: 90px;
+    align-items: center;
+    gap: 20px;
+    width: 160px;
+}
+#yellowTaxi img{
+    height: 70px;
+    width: 60px;
+}
+#yellowTaxi h1{
+    font-size: 25px;
+    color: green;
+}
+#carpoolTaxi{
+    /* border: 2px solid; */
+    display: flex;
+    gap: 20px;
+    width: 180px;
+    height: 90px;
+    align-items: center;
+}
+#carpoolTaxi img{
+    height: 70px;
+    width: 60px;
+
+}
+#carpoolTaxi h1{
+    font-size: 25px;
+    color: green;
+}
+#two{
+    height: 90px;
+    width: 760px;
+    font-size: 25px;
+    font-weight: bold;
+    align-items: center;
+    display: flex;
+    /* border: 2px solid; */
+    gap: 140px;
+    padding-left: 90px;
+}
+
+#three{
+    /* border: 2px solid; */
+    height: 580px;
+    display: flex;
+    flex-direction: column;
+    background-color: #f2d34e;
+    /* justify-content: center; */
+}
+#three h1{
+    padding-top: 62px;
+    padding-left: 650px;
+    font-size: 50px;
+}
+#maindiv1{
+    display: flex;
+    gap: 80px;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* border: 2px solid; */
+    padding-left: 280px;
+    padding-top: 90px;
+}
+#maindiv1 div{
+    /* padding: 50px; */
+    /* border: 2px solid; */
+    font-size: 40px;
+    font-weight: bold;
+    color: #707070;
+    width: 250px;
+    text-align: center;
+}
+#AIRPORT{
+    /* border: 2px solid; */
+    color: white;
+    background-color: black;
+    border-radius: 30px;
+}
+#maindiv2{
+    /* border: 2px solid; */
+    display: flex;
+    gap: 340px;
+    padding-top: 50px;
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 300px;
+}
+#maindiv3{
+    /* border: 2px solid; */
+    display: flex;
+    gap: 190px;
+    /* padding-top: 50px; */
+    font-size: 30px;
+    padding-left: 290px;
+}
+#maindiv3 input{
+    background-color: #f2d34e;
+    border: 2px solid gray;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    height: 40px;
+    width: 250px;
+}
+#maindiv3 input::placeholder{
+    font-size: 20px;
+    
+}
+#maindiv3 input+input+input{
+    font-size: 25px;
+}
+#oonnee{
+    background-image: url(ic_gps_location.svg);
+    background-repeat: no-repeat;
+    background-position: 225px;
+    background-size: 20px;
+}
+#maindiv4{
+    padding-top: 60px;
+    /* padding-left: 200px; */
+    /* border: 2px solid; */
+    height: 80px;
+    width: 992px;
+    display: flex;
+    padding-left: 700px;
+    /* justify-content: center; */
+    align-items: center;
+}
+#maindiv4 div{
+    border-radius: 35px;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    width: 300px;
+    height: 70px;
+    /* border: 2px solid; */
+}
+#four{
+    padding-left: 150px;
+    /* border: 2px solid; */
+    display: flex;
+    gap: 500px;
+}
+#fourone h1{
+    font-size: 50px;
+}
+#fourone{
+    padding-top: 150px;
+}
+#aaaa{
+    display: flex;
+    gap: 40px;
+}
+#aaaa img{
+    height: 40px;
+    /* display: flex; */
+    gap: 20px;
+    
+}
+
+#fourtwo img{
+    height: 500px;
+}
+#five{
+    /* border: 2px solid; */
+    height: 900px;
+}
+#fiveone h1{
+    padding-left: 150px;
+    font-size: 50px;
+}
+#fiveone span{
+    font-size: 38px;
+    padding-left: 150px;
+}
+#fivetwo{
+    padding-top: 50px;
+    padding-left: 150px;
+    /* border: 2px solid; */
+    display: grid;
+    grid-template-rows: repeat(3,250px);
+    grid-template-columns: 500px 500px 500px;
+    
+}
+#fivetwo div img{
+    padding-right: 50px;
+    padding-left: 14px;
+    /* border: 2px solid; */
+    height: 100px;
+
+}
+.green {
+
+    /* width: 600px; */
+    /* height: 200px; */
+    font-size: 30px;
+    display: flex;
+    /* border: 2px solid; */
+    align-items: center;
+}
+.green1{
+    border-bottom: 0.7px dotted;
+}
+.green3{
+    border-left: 0.7px dotted;
+    border-bottom: 0.7px dotted;
+}
+.green2{
+    border-left: 0.7px dotted;
+    border-bottom: 0.7px dotted;
+}
+#green2{
+    border-left: 0.7px dotted;
+}
+#green3{
+    border-left: 0.7px dotted;
+}
+#sec3{
+    /* border: 2px solid red; */
+    padding-top: 50px;
+    height: 1000px;
+}
+#six{
+    /* border: 2px solid; */
+    height: 1000px;
+    background-image: url(airportBgLocationImg.png);
+    background-repeat: no-repeat;
+}
+#sixone p{
+    padding-left: 150px;
+    font-size: 40px;
+}
+#sixone h1{
+    padding-top: 80px;
+    padding-left: 150px;
+    font-size: 45px;
+}
+#sixone{
+    height: 100px;
+    /* border: 2px solid; */
+}
+#sixtwo img{
+    height: 330px;
+    display: flex;
+    border-radius: 15px;
+    
+}
+#sixtwo{
+    padding-left: 150px;
+    padding-top: 440px;
+    /* border-radius: 10px; */
+    display: flex;
+    gap: 80px;
+}
+#sec4{
+    height: 240px;
+    padding-top: 80px;
+    /* border: 2px solid; */
+}
+#seven{
+    display: flex;
+    gap: 50px;
+}
+#sec4 h1{
+    padding-left: 150px;
+    font-size: 50px;
+}
+#sevenone h3{
+    /* padding-top: 0px; */
+    padding-left: 150px;
+    font-size: 40px;
+}
+#sevenone p{
+    padding-left: 150px;
+    font-size: 30px;
+}
+#sevenone div{
+    padding-left: 150px;
+    font-size: 30px;
+}
+#sevenoneaa {
+    display: flex;
+    gap: 20px;
+    /* height: 60px; */
+}
+#seventwo img{
+    height: 150px;
+}
+
+#sec5{
+    height: 60px;
+    align-items: center;
+    padding-left: 150px;
+    /* border: 2px solid; */
+    display: flex;
+    gap: 50px;
+}
+#sec5 div{
+    border-radius: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #707070;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid; */
+    height: 50px;
+    width: 150px;
+}
+#sec6{
+    padding-right: 150px;
+    padding-left: 150px;
+    padding-top: 70px;
+    height: 700px;
+    /* border: 2px solid; */
+    
+}
+#eight{
+    /* border: 1px solid; */
+    height: 700px;
+}
+#eightone{
+    padding-left: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    background-color: #00000008;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 180px;
+    border: 0.5px solid;
+    border-bottom: none;
+}
+.eighttwo{
+    padding-left: 25px;
+    border: 0.10px solid;
+    border-bottom: none;
+    height: 120px;
+    align-items: center;
+    /* justify-content: center; */
+    display: flex;
+    gap: 40px;
+}
+.booknow{
+    border-radius: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    background-color: #fdc32e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 140px;
+    /* border: 2px solid; */
+}
+#sec7{
+    padding-top: 50px;
+    /* border: 2px solid; */
+}
+#nine{
+    padding-left: 150px;
+    font-size: 30px;
+}
+#sec8{
+    /* border: 2px solid; */
+    padding-top: 20px;
+}
+#ten{
+    font-weight: bold;
+    color: #167ffb;
+    padding-left: 150px;
+    font-size: 35px;
+    display: flex;
+    gap: 20px;
+}
+#ten div:hover{
+    color: #1356ba;
+    text-decoration: underline;
+}
+#eleven{
+        padding-left: 150px;
+        padding-top: 40px;
+        display: grid;
+        column-gap: 30px;
+        row-gap: 95px;
+        grid-template-columns: 720px 420px;
+        grid-template-rows: 420px 420px;
+    
+}
+/* #eleven{
+    height: 11 00px;
+    padding-left: 150px;
+    padding-right: 150px;
+    border: 2px solid;
+} */
+#elevenone{
+    height: 720px;
+    width: 700px;
+}
+#eleventwo{
+    padding-top:0%;
+    width: 600px;
+}
+#eleventhree{
+    padding-bottom: 200px;
+    width: 700px;
+}
+#sec10{
+    padding-right: 150px;
+    padding-left: 150px;
+    padding-top: 40px;
+    /* border: 2px solid; */
+}
+#sec10 h1{
+    font-size: 40px;
+    
+}
+#twelve{
+    padding-top: 40px;
+    display: flex;
+    gap: 50px;
+}
+#twelveone img{
+    height: 300px;
+}
+#twelvetwo p{
+    font-size: 40px;
+
+}
+#twelvetwo h2{
+    font-size: 30px;
+}
+#sec11{
+    background-color: #f3f3f3;
+    /* border: 2px solid; */
+    height: 700px;
+}
+#thirtin{
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 100px;
+    display: flex;
+    gap: 100px;
+}
+#thirtintwo img{
+    height: 500px;    
+}
+#thirtinone h1{
+    font-size: 40px;
+}
+#thirtinone h4{
+    font-size: 30px;
+}
+#supportquickride{
+    color: #0d6efd;
+    font-weight: bold;
+    font-size: 34px;
+}
+#supportquickride:hover{
+    text-decoration: underline;
+}
+
+.greenheading{
+    color: green;
+}
+#sec12{
+    padding-left: 150px;
+    height: 100px;
+    /* border: 2px solid; */
+}
+#fourtin{
+    height: 100px;
+    display: flex;
+    gap: 180px;
+    /* justify-content: center; */
+    align-items:center;
+    font-size: 40px;
+    font-weight: bold;
+}
+#fourtin div:hover{
+    color: #0d6efd;
+    text-decoration: underline;
+}
+#sec13{
+    padding-left: 150px;
+    height: 430px;
+    border: 2px solid;
+    background-color: #3b3b3b;
+}
+#fivtin{
+    padding-top: 60px;
+    display: flex;
+    gap: 160px;
+    
+}
+#fivtin h1:hover{
+    text-decoration: underline;
+    color: #0d6efd;
+    font-weight: bold;
+}
+#lastlogo{
+    height: 150px;
+}
+#fivtinone p{
+    font-size: 23px;
+    color: white;
+}
+#lastdiv img{
+    height: 80px;
+}
+#fivtinthree h1{
+    font-size: 30px;
+    color: white;
+}
+#fivtinthree p{
+    font-size: 20px;
+    color: white;
+}
+#fivtintwo h1{
+    font-size: 30px;
+    color: white;
+}
+#fivtinfour{
+    font-size: 20px;
+    color: white;
+}
+#sec14{
+    border: 2px solid;
+}
+#sec14 marquee div{
+    border: 2px dotted green;
+    width: 180px;
+    height: 30px;
+    display: flex;
+    font-size: 20px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    background-color: white;
+    color: green;
+    
+}
+#sec14 marquee {
+    position: fixed;
+    bottom: 0.5%;
+}
+
